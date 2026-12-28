@@ -1,41 +1,110 @@
-doc "Awesome Name" {
+doc "Awesome South Africa Travel" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
+    custom("Awesome Travel", "https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg", "https://github.com/awelist/awesome-travel"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of resources for traveling in South Africa, covering official tourism portals, national parks, wildlife reserves, rail journeys, and regional guides.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | South Africa is a diverse southernmost African destination offering spectacular wildlife reserves, dramatic coastal peninsulas, historic wine estates, and rugged mountain ranges. This list is intended for wildlife safari travelers, outdoor adventurers, road-trip explorers, and cultural historians.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Official & Planning" {
+    | Essential official government entry portals, tourism boards, visa guidelines, and weather tracking.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [South African Tourism (Official Portal)](https://www.southafrica.net/) - Official national tourism board guide featuring destination highlights, travel itineraries, and cultural guides.
+    | - [Department of Home Affairs - Visas](https://www.dha.gov.za/) - Official government portal for checking tourist visa entry requirements, passport regulations, and immigration rules.
+    | - [South African Weather Service (SAWS)](https://www.weathersa.co.za/) - Official national meteorological agency providing regional weather forecasts, severe weather warnings, and climate tracking.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Transportation" {
+    | Navigating national rail networks, luxury tourist trains, domestic aviation, and car rental infrastructure.
+    |
+    | - [South African Airways (SAA)](https://www.flysaa.com/) - National flag carrier operating domestic routes and regional African connections.
+    | - [Airlink](https://www.flyairlink.com/) - Major regional airline providing extensive connectivity between major metropolitan hubs and safari airstrips.
+    | - [Rovos Rail / Blue Train](https://www.rovos.com/) - World-renowned luxury tourist train operators offering scenic rail journeys across South Africa's historic routes.
+  }
+
+  section "Destinations & Regions" {
+    section "Cape Town & Western Cape" {
+      | - [Cape Town Tourism (Official City Portal)](https://www.capetown.travel/) - Official municipal visitor guide for exploring Table Mountain, V&A Waterfront, Cape Peninsula, and wine estates.
+      | - [SANParks Table Mountain National Park](https://www.sanparks.org/parks/table-mountain) - Official administration portal for hiking trails, Cape Point, and protected floral reserves.
+      | - [Wines of South Africa (WOSA)](https://www.wosa.co.za/) - Official visitor guide for exploring historic wine regions in Stellenbosch, Franschhoek, and Paarl.
+    }
+
+    section "Johannesburg & Gauteng" {
+      | - [Gauteng Tourism Authority](https://www.gauteng.net/) - Official regional visitor guide for exploring Johannesburg, Soweto heritage sites, and the Cradle of Humankind.
+      | - [Constitution Hill Human Rights Precinct](https://www.constitutionhill.org.za/) - Official visitor portal for the historic fort and prison complex overlooking Johannesburg.
+    }
+
+    section "Kruger National Park & Lowveld" {
+      | - [SANParks Kruger National Park](https://www.sanparks.org/parks/kruger) - Official official booking and visitor portal for South Africa's premier wildlife reserve, rest camps, and game viewing routes.
+    }
+
+    section "Garden Route & Eastern Cape" {
+      | - [Garden Route Tourism Portal](https://www.westerncape.gov.za/) - Official regional guide for coastal towns, Knysna lagoon, Tsitsikamma National Park, and coastal forests.
+    }
+
+    section "KwaZulu-Natal & Drakensberg" {
+      | - [Tourism KwaZulu-Natal](https://www.zulu.org.za/) - Official regional portal for exploring Durban's beachfront, the Battlefields route, and uKhahlamba-Drakensberg Park.
+      | - [Ezemvelo KZN Wildlife](https://www.kznwildlife.com/) - Official provincial agency managing game reserves, Hluhluwe–iMfolozi Park, and Drakensberg mountain hiking routes.
     }
   }
 
+  section "Safety & Emergency Services" {
+    | Practical advice on emergency contact numbers, medical assistance, and traveler safety protocols.
+    |
+    | - [South African Police Service (SAPS) Emergency (Dial 10111)](https://www.sps.gov.za/) - Direct national emergency dispatch number for police assistance.
+    | - [National Ambulance & Fire Emergency (Dial 10177)](https://www.gov.za/) - Direct emergency dispatch for medical rescue and fire services.
+  }
+
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [awesome-travel](https://github.com/awelist/awesome-travel)
+    | - [awesome-argentina-travel](https://github.com/awelist/awesome-argentina-travel)
+    | - [awesome-australia-travel](https://github.com/awelist/awesome-australia-travel)
+    | - [awesome-brazil-travel](https://github.com/awelist/awesome-brazil-travel)
+    | - [awesome-chile-travel](https://github.com/awelist/awesome-chile-travel)
+    | - [awesome-china-travel](https://github.com/awelist/awesome-china-travel)
+    | - [awesome-costa-rica-travel](https://github.com/awelist/awesome-costa-rica-travel)
+    | - [awesome-croatia-travel](https://github.com/awelist/awesome-croatia-travel)
+    | - [awesome-czech-republic-travel](https://github.com/awelist/awesome-czech-republic-travel)
+    | - [awesome-denmark-travel](https://github.com/awelist/awesome-denmark-travel)
+    | - [awesome-egypt-travel](https://github.com/awelist/awesome-egypt-travel)
+    | - [awesome-finland-travel](https://github.com/awelist/awesome-finland-travel)
+    | - [awesome-france-travel](https://github.com/awelist/awesome-france-travel)
+    | - [awesome-germany-travel](https://github.com/awelist/awesome-germany-travel)
+    | - [awesome-greece-travel](https://github.com/awelist/awesome-greece-travel)
+    | - [awesome-hungary-travel](https://github.com/awelist/awesome-hungary-travel)
+    | - [awesome-iceland-travel](https://github.com/awelist/awesome-iceland-travel)
+    | - [awesome-india-travel](https://github.com/awelist/awesome-india-travel)
+    | - [awesome-indonesia-travel](https://github.com/awelist/awesome-indonesia-travel)
+    | - [awesome-ireland-travel](https://github.com/awelist/awesome-ireland-travel)
+    | - [awesome-italy-travel](https://github.com/awelist/awesome-italy-travel)
+    | - [awesome-japan-travel](https://github.com/awelist/awesome-japan-travel)
+    | - [awesome-kenya-travel](https://github.com/awelist/awesome-kenya-travel)
+    | - [awesome-malaysia-travel](https://github.com/awelist/awesome-malaysia-travel)
+    | - [awesome-mexico-travel](https://github.com/awelist/awesome-mexico-travel)
+    | - [awesome-morocco-travel](https://github.com/awelist/awesome-morocco-travel)
+    | - [awesome-netherlands-travel](https://github.com/awelist/awesome-netherlands-travel)
+    | - [awesome-new-zealand-travel](https://github.com/awelist/awesome-new-zealand-travel)
+    | - [awesome-norway-travel](https://github.com/awelist/awesome-norway-travel)
+    | - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
+    | - [awesome-philippines-travel](https://github.com/awelist/awesome-philippines-travel)
+    | - [awesome-poland-travel](https://github.com/awelist/awesome-poland-travel)
+    | - [awesome-portugal-travel](https://github.com/awelist/awesome-portugal-travel)
+    | - [awesome-romania-travel](https://github.com/awelist/awesome-romania-travel)
+    | - [awesome-serbia-travel](https://github.com/awelist/awesome-serbia-travel)
+    | - [awesome-singapore-travel](https://github.com/awelist/awesome-singapore-travel)
+    | - [awesome-south-korea-travel](https://github.com/awelist/awesome-south-korea-travel)
+    | - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
   }
 
   section "Contribute" {
@@ -46,16 +115,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
