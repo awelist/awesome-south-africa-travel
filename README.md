@@ -1,32 +1,29 @@
-# Awesome South Africa Travel [![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel)
+# Awesome South Africa Travel
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Official & Planning](#official-planning)
+- [Transportation](#transportation)
+- [Destinations & Regions](#destinations-regions)
+  - [Cape Town & Western Cape](#cape-town-western-cape)
+  - [Johannesburg & Gauteng](#johannesburg-gauteng)
+  - [Kruger National Park & Lowveld](#kruger-national-park-lowveld)
+  - [Garden Route & Eastern Cape](#garden-route-eastern-cape)
+  - [KwaZulu-Natal & Drakensberg](#kwazulu-natal-drakensberg)
+- [Safety & Emergency Services](#safety-emergency-services)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for traveling in South Africa, covering official tourism portals, national parks, wildlife reserves, rail journeys, and regional guides.
 
 South Africa is a diverse southernmost African destination offering spectacular wildlife reserves, dramatic coastal peninsulas, historic wine estates, and rugged mountain ranges. This list is intended for wildlife safari travelers, outdoor adventurers, road-trip explorers, and cultural historians.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
-
-## Contents
-
-- [Official & Planning](#official--planning)
-- [Transportation](#transportation)
-- [Destinations & Regions](#destinations--regions)
-  - [Cape Town & Western Cape](#cape-town--western-cape)
-  - [Johannesburg & Gauteng](#johannesburg--gauteng)
-  - [Kruger National Park & Lowveld](#kruger-national-park--lowveld)
-  - [Garden Route & Eastern Cape](#garden-route--eastern-cape)
-  - [KwaZulu-Natal & Drakensberg](#kwazulu-natal--drakensberg)
-- [Safety & Emergency Services](#safety--emergency-services)
-- [Related Awesome Lists](#related-awesome-lists)
-- [Contribute](#contribute)
-- [License](#license)
 
 ## Official & Planning
 
@@ -117,7 +114,7 @@ Practical advice on emergency contact numbers, medical assistance, and traveler 
 - [awesome-singapore-travel](https://github.com/awelist/awesome-singapore-travel)
 - [awesome-south-korea-travel](https://github.com/awelist/awesome-south-korea-travel)
 - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
